@@ -162,7 +162,7 @@ def explore_images(inventory, show):
                 f"{CLASS_NAMES[image_class]} | {record['image_id']}", fontsize=10
             )
             axes[row, column].axis("off")
-    fig.suptitle("Synthetic teaching images: three examples per category", fontsize=13)
+    fig.suptitle("Synthetic images: three examples per category", fontsize=13)
     fig.tight_layout(rect=(0, 0, 1, 0.96))
     save_figure(fig, "01_image_examples.png", show)
 
@@ -295,7 +295,7 @@ def get_split_manifest():
     )
     expected = np.array([[72, 72, 72], [24, 24, 24], [24, 24, 24]])
     if len(manifest) != 360 or not np.array_equal(counts.to_numpy(), expected):
-        raise ValueError("Expected a stratified 216/72/72 split of the 360 teaching images.")
+        raise ValueError("Expected a stratified 216/72/72 split of the 360 synthetic images.")
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     if not manifest_path.exists():
         manifest.to_csv(manifest_path, index=False)

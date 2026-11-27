@@ -8,7 +8,7 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Course data and generated training outputs
+# Source data and generated training outputs
 /data/
 /outputs/
 *.pth

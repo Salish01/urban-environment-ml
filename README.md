@@ -1,8 +1,8 @@
 # Urban Environment Classification and Temperature Prediction
 
-A SIE 598 course project by Wenjun Teng, University of Maine. A CNN classifies synthetic aerial-style images, an MLP predicts land surface temperature from environmental features, and PCA visualizes the numerical inputs.
+A machine learning project by Wenjun Teng. A CNN classifies synthetic aerial-style images, an MLP predicts land surface temperature from environmental features, and PCA visualizes the numerical inputs.
 
-The dataset contains **360 synthetic teaching samples**, not real satellite imagery or environmental measurements. The results describe this dataset only.
+The dataset contains **360 synthetic samples**, not real satellite imagery or environmental measurements. The results describe this dataset only.
 
 ## Methods
 
@@ -49,7 +49,7 @@ The recorded run used **Python 3.14** and CPU PyTorch. Dependency versions are p
 
 ### 1. Prepare the data
 
-Obtain the original `P2_datasets.zip` from the course materials. Extract it, then copy the **contents** of `P2_datasets/` into a folder named `data/` beside `urban_environment_ml.py`.
+Extract the original dataset archive (`P2_datasets.zip`), then copy the **contents** of `P2_datasets/` into a folder named `data/` beside `urban_environment_ml.py`.
 
 | Required local path | Contents |
 | --- | --- |
@@ -58,7 +58,7 @@ Obtain the original `P2_datasets.zip` from the course materials. Extract it, the
 | `data/satellite_images/vegetation/` | 120 PNG images |
 | `data/satellite_images/mixed/` | 120 PNG images |
 
-The source data was supplied for SIE 598. No redistribution license was included with the supplied files, so the raw dataset and assignment handout are not bundled in this repository.
+The original dataset is not bundled in this repository. Reproducing the analysis requires the source files listed above; the figures, report and presentation show results from the recorded run.
 
 ### 2. Install and run
 
