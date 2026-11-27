@@ -15,6 +15,10 @@ __pycache__/
 *.pt
 *.ckpt
 
+# Local reports and presentations
+/docs/*.docx
+/docs/*.pptx
+
 # Credentials and temporary files
 .env
 .env.*

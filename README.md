@@ -1,6 +1,6 @@
 # Urban Environment Classification and Temperature Prediction
 
-A machine learning project by Wenjun Teng. A CNN classifies synthetic aerial-style images, an MLP predicts land surface temperature from environmental features, and PCA visualizes the numerical inputs.
+A CNN classifies synthetic aerial-style images, an MLP predicts land surface temperature from environmental features, and PCA visualizes the numerical inputs.
 
 The dataset contains **360 synthetic samples**, not real satellite imagery or environmental measurements. The results describe this dataset only.
 
@@ -58,7 +58,7 @@ Extract the original dataset archive (`P2_datasets.zip`), then copy the **conten
 | `data/satellite_images/vegetation/` | 120 PNG images |
 | `data/satellite_images/mixed/` | 120 PNG images |
 
-The original dataset is not bundled in this repository. Reproducing the analysis requires the source files listed above; the figures, report and presentation show results from the recorded run.
+The original dataset is not bundled in this repository. Reproducing the analysis requires the source files listed above; the figures and metrics above show results from the recorded run.
 
 ### 2. Install and run
 
@@ -95,8 +95,6 @@ Part 3 requires the split saved by Part 2. Part 4 requires the CNN and regressio
 | --- | --- |
 | [urban_environment_ml.py](urban_environment_ml.py) | Complete analysis and training program |
 | [requirements.txt](requirements.txt) | Python dependencies |
-| [docs/urban_environment_ml_report.docx](docs/urban_environment_ml_report.docx) | Written project report |
-| [docs/urban_environment_ml_presentation.pptx](docs/urban_environment_ml_presentation.pptx) | Nine-slide presentation |
 | `docs/images/` | Selected figures shown above |
 
 Raw data, generated outputs, trained weights, virtual environments and IDE settings stay local and are excluded by `.gitignore`.
